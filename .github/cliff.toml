@@ -52,6 +52,19 @@ body = """
         {% endif -%}
     {% endfor -%}
 {% endfor -%}
+
+{%- if version -%}
+{%- if github %}
+    ## Contributors
+    We would like to thank all of the contributors who made this release possible!
+    Including but not limited to:
+    {%- for contributor in github.contributors -%}
+    {%- if contributor.username and contributor.username is not ending_with("[bot]") -%}
+        {% raw %} {% endraw -%}@{{ contributor.username }}
+    {%- endif -%}
+    {%- endfor -%}
+{%- endif -%}
+{%- endif -%}
 """
 
 footer = """
