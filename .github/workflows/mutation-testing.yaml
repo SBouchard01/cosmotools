@@ -1,0 +1,36 @@
+name: Mutation testing
+
+on:
+  workflow_dispatch:
+
+jobs:
+  mutation-testing:
+    name: Mutation Testing
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v7
+        with:
+          ref: ${{ github.ref }}
+      - name: Set up Python
+        uses: actions/setup-python@v7
+        with:
+          python-version: "3.13"
+      - name: Install dependencies
+        run: pip install -e .[dev]
+      - name: Run mutation testing
+        run: mutmut run
+      - name: Report
+        if: always()
+        run: |
+          mutmut export-cicd-stats
+          {
+            if [ -f .mutmut-cache/mutmut-cicd-stats.json ]; then
+              echo '```json'
+              cat .mutmut-cache/mutmut-cicd-stats.json
+              echo
+              echo '```'
+            else
+              echo "_No mutation testing report produced (tests likely failed before collection)._"
+            fi
+          } >> $GITHUB_STEP_SUMMARY
