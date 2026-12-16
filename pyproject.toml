@@ -3,10 +3,12 @@ requires = ["setuptools", "setuptools-git-versioning"]
 build-backend = "setuptools.build_meta"
 
 [project]
-name = "my_package"
-# description = "A short description of the project."
-# authors = []
-# maintainers = []
+name = "cosmotools"
+description = "A suite of tools for cosmological analysis."
+authors = [
+    { name = "Simon Bouchard", email = "simonbouchard47@gmail.com" },
+]
+maintainers = []
 # classifiers = []
 readme = "README.md"
 license = "MIT"
@@ -33,9 +35,9 @@ docs = [
 ]
 
 [project.urls]
-# Repository = "https://github.com/myusername/my_package"
-# Documentation = "https://readthedocs.org"
-# Issues = "https://github.com/myusername/my_package/issues"
+Repository = "https://github.com/SBouchard01/cosmotools"
+Documentation = "https://cosmotools.readthedocs.io"
+Issues = "https://github.com/SBouchard01/cosmotools/issues"
 
 [tool.setuptools-git-versioning]
 enabled = true
