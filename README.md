@@ -7,7 +7,7 @@
 [![Mutation testing](https://github.com/SBouchard01/cosmotools/actions/workflows/mutation-testing.yaml/badge.svg?branch=main)](https://github.com/SBouchard01/cosmotools/actions/workflows/mutation-testing.yaml)
 ![Coverage](https://img.shields.io/endpoint?url=https://gist.githubusercontent.com/SBouchard01/856f98f722ee5b509a58740f22daae42/raw/coverage-values.json)
 ![CRAP](https://img.shields.io/endpoint?url=https://gist.githubusercontent.com/SBouchard01/856f98f722ee5b509a58740f22daae42/raw/crapscore-values.json)
-[![Python](https://img.shields.io/pypi/pyversions/cosmotools?logo=pypi)](https://pypi.org/project/cosmotools/)
+[![Python](https://img.shields.io/pypi/pyversions/cosmotools?logo=python)](https://pypi.org/project/cosmotools/)
 
 A suite of tools for cosmological analysis.
 
