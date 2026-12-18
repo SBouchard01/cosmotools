@@ -48,6 +48,8 @@ docs = [
 Repository = "https://github.com/SBouchard01/cosmotools"
 Documentation = "https://cosmotools.readthedocs.io"
 Issues = "https://github.com/SBouchard01/cosmotools/issues"
+"Release Notes" = "https://github.com/SBouchard01/cosmotools/releases"
+PyPI = "https://pypi.org/project/cosmotools/"
 
 [tool.setuptools-git-versioning]
 enabled = true
