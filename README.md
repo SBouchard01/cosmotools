@@ -1,12 +1,13 @@
 # CosmoTools
 
-<!-- [![Python](https://img.shields.io/pypi/pyversions/cosmotools?color=4c1&logo=pypi)](https://pypi.org/project/cosmotools/) -->
 [![Release](https://img.shields.io/github/v/release/SBouchard01/cosmotools?color=818CF8&logo=github)](https://github.com/SBouchard01/cosmotools/releases)
+[![Python](https://img.shields.io/pypi/v/cosmotools?color=4c1&logo=pypi)](https://pypi.org/project/cosmotools/)
 [![License](https://img.shields.io/github/license/SBouchard01/cosmotools?color=fab005)](LICENSE)
 [![Tests](https://github.com/SBouchard01/cosmotools/actions/workflows/release-main.yaml/badge.svg)](https://github.com/SBouchard01/cosmotools/actions/workflows/release-main.yaml)
 [![Mutation testing](https://github.com/SBouchard01/cosmotools/actions/workflows/mutation-testing.yaml/badge.svg?branch=main)](https://github.com/SBouchard01/cosmotools/actions/workflows/mutation-testing.yaml)
 ![Coverage](https://img.shields.io/endpoint?url=https://gist.githubusercontent.com/SBouchard01/856f98f722ee5b509a58740f22daae42/raw/coverage-values.json)
 ![CRAP](https://img.shields.io/endpoint?url=https://gist.githubusercontent.com/SBouchard01/856f98f722ee5b509a58740f22daae42/raw/crapscore-values.json)
+[![Python](https://img.shields.io/pypi/pyversions/cosmotools?logo=pypi)](https://pypi.org/project/cosmotools/)
 
 A suite of tools for cosmological analysis.
 
