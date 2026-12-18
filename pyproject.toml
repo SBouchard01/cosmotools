@@ -29,18 +29,19 @@ dependencies = []
 
 [project.optional-dependencies]
 dev = [
-    "pre-commit",
-    "ruff",
-    "ty",
-    "pytest",
-    "pytest-cov",
-    "crap4py",
-    "mutmut",
+    "crap4py>=0.1.1",
+    "mutmut>=3.10.0",
+    "pre-commit>=4.7.0",
+    "pytest>=9.2.0",
+    "pytest-cov>=7.1.0",
+    "ruff>=0.17.8",
+    "ty>=1.5.0",
 ]
 docs = [
-    "sphinx",
-    "sphinx-book-theme",
-    "myst_nb",
+    "myst-nb>=1.4.0",
+    "sphinx>=9.2.0",
+    "sphinx-book-theme>=1.4.0",
+    "sphinx-design>=0.8.0",
 ]
 
 [project.urls]
