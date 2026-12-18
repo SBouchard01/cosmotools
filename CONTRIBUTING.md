@@ -4,10 +4,10 @@ This document is for anyone considering opening a discussion, issue, or pull req
 ## Table of Contents <!-- omit in toc -->
 - [Workflow](#workflow)
 - [Quick guide](#quick-guide)
-  - [I'd like to contribute code](#id-like-to-contribute-code)
-  - [Something isn't working](#something-isnt-working)
+  - [I would like to contribute code](#i-would-like-to-contribute-code)
+  - [Something is not working](#something-is-not-working)
   - [I have an idea or feature request](#i-have-an-idea-or-feature-request)
-  - [I've implemented something and want to submit it](#ive-implemented-something-and-want-to-submit-it)
+  - [I have implemented something and want to submit it](#i-have-implemented-something-and-want-to-submit-it)
   - [I need help setting up the project](#i-need-help-setting-up-the-project)
 - [Policies and Conventions](#policies-and-conventions)
   - [Issues are actionable](#issues-are-actionable)
@@ -31,11 +31,11 @@ To differenciate spaces of discussion, we separate the process in three separate
 
 
 ## Quick guide
-### I'd like to contribute code
+### I would like to contribute code
 All issues in the repository are [actionable](#issues-are-actionable), and can be a good place to start contributing.
 Issues that are especially friendly to newcomers are tagged [`good first issue`](https://github.com/SBouchard01/cosmotools/labels/good%20first%20issue).
 
-### Something isn't working
+### Something is not working
 First, search [existing issues](https://github.com/SBouchard01/cosmotools/issues) and [discussions](https://github.com/SBouchard01/cosmotools/discussions) to see if your problem has already been reported.
 If you can't find anything, please open a [Bug Report Issue](https://github.com/SBouchard01/cosmotools/issues/new?template=bug_report.yml) and fill in the template completely.
 
@@ -45,7 +45,7 @@ If you can't find anything, please open a [Bug Report Issue](https://github.com/
 ### I have an idea or feature request
 Search first, as someone may have already suggested it. If not, open a discussion in [Feature Requests & Ideas](https://github.com/SBouchard01/cosmotools/discussions/categories/feature-requests-ideas).
 
-### I've implemented something and want to submit it
+### I have implemented something and want to submit it
 Feel free to open a [Pull Request](https://github.com/SBouchard01/cosmotools/pulls). If your change is large or complex, please open a discussion first to get feedback before you start coding.
 
 ### I need help setting up the project
