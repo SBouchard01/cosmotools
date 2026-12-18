@@ -57,6 +57,7 @@ body = """
 {%- if github %}
     ## Contributors
     We would like to thank all of the contributors who made this release possible!
+
     Including but not limited to:
     {%- for contributor in github.contributors -%}
     {%- if contributor.username and contributor.username is not ending_with("[bot]") -%}
