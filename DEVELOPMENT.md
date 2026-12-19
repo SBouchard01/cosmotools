@@ -3,6 +3,13 @@
 This document covers the technical side of the codebase: environment setup, code quality, testing, and conventions.
 Read [CONTRIBUTING.md](CONTRIBUTING.md) for information on the process side: how to contribute, submit issues, and make pull requests.
 
+## Guidelines
+The project is designed to be a toolbox with high modularity and maintainability.
+To achieve this goal, we recommend following this set of guidelines in addition to the enforced practices described below:
+- **Use a minimal set of dependencies:** While we don't want to reinvent the wheel, we want to avoid unnecessary dependencies that can introduce complexity and potential conflicts. This is a subtle balance to find, and we encourage contributors to discuss any new dependencies before adding them.
+- **Design for compatibility:** The tools should be designed to work well with existing tools used by the community (e.g. `astropy`); we do not want to create a [16th standard](https://xkcd.com/927/).
+- **Prefer pure functions:** As some of the elements of the toolbox may be used in high-performance computing contexts (e.g.`jax`), we recommend using pure functions whenever possible. This means avoiding side effects and mutable state, which can lead to unexpected behavior and make testing more difficult.
+
 ## Project structure
 The project follows a standard Python package structure:
 ```
