@@ -170,6 +170,15 @@ def test_catch_exception_with_traceback(stream):
     assert "CRITICAL" in stream.getvalue()
     assert "Traceback (most recent call last)" in stream.getvalue()
     assert "ZeroDivisionError" in stream.getvalue()
+    assert "An error occurred." in stream.getvalue()
+
+
+def test_catch_keyboard_interrupt(stream):
+    with pytest.raises(KeyboardInterrupt), logging_context(stream=stream):
+        raise KeyboardInterrupt
+    assert "CRITICAL" in stream.getvalue()
+    assert "KeyboardInterrupt" in stream.getvalue()
+    assert "Interrupted by the user." in stream.getvalue()
 
 
 def test_script_renames_main():
