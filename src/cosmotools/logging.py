@@ -122,7 +122,7 @@ class LoggerContext:
         self._active = True  # Flag to indicate if the context is active
 
         _now = dt.datetime.now().astimezone().strftime("%Y-%m-%d %H:%M:%S")
-        logger.debug(f"Starting logging context at {_now}")
+        logger.debug("Starting logging context at %s", _now)
 
     def __enter__(self) -> Self:
         """Enter context."""
@@ -150,7 +150,7 @@ class LoggerContext:
             logger.warning("Logging context has already been reset.")
             return
         _now = dt.datetime.now().astimezone().strftime("%Y-%m-%d %H:%M:%S")
-        logger.debug(f"Exiting logging context at {_now}")
+        logger.debug("Exiting logging context at %s", _now)
 
         logging.basicConfig(level=self._level, handlers=self._handlers, force=True)
         sys.excepthook = self._excepthook
